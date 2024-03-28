@@ -34,4 +34,4 @@
 
 7. 승인 or 거절 후 firebase store에 이를 저장하는 로직을 보냄
 
-8. 저장 후 stat page를 구성하는데 chart가 isReady아니라면 fail 화면, 새로고침 할 때마다 확인
+8. 저장 후 stat page를 구성하는데 chart가 isReady아니라면 "아직 설문이 진행중입니다" 화면, 새로고침 할 때마다 확인
